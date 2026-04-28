@@ -21,6 +21,7 @@ import chamadonRasm from '../assets/chamadon.png';
  import kukun from '../assets/kukun.jpg';
  import sony from '../assets/sony.jpg';
  import quloqchin from '../assets/quloqchin.jpg';
+ import telefonRasm from '../assets/telefon.png'
   
   export const DATA = [
   {
@@ -262,5 +263,15 @@ import chamadonRasm from '../assets/chamadon.png';
     url: [soatRasm],
     description: "Kundalik va ish uchrashuvlari uchun klassik qo'l soati.",
     category: "Aksessuarlar"
+  },
+  {
+    id: 25,
+    title: "Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256 GB, qora, ko'k, tilla",
+    price: 2499000,
+    oldPrice: 3010000, 
+    model: "299 880", 
+    url: [telefonRasm], 
+    rating: 5.0,
+    reviews: 8
   }
 ];
